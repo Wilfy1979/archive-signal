@@ -123,6 +123,35 @@ This register documents historically significant recordings whose original captu
 
 ---
 
+## Entry 007 — Sam Garnham's *Mansun Heaven* (`mansun.f9.co.uk` / `mansunheaven.co.uk` / `ftp://mansunheaven.myftp.org`): *Liverpool Uni 2002, Peel 2000, Lamacq 1998 & 4.5 GB FTP Vault*
+
+- **Status:** `PARTIAL` *(5 full-length `.wma` live Manchester 1997 & 2002 recordings ARE RECOVERED — 3 from `mansun.f9.co.uk/new/` and 2 from Richard's own `mansunheaven.co.uk/richie/` directory — along with `bootlegs.php`, `credits.php` thanking `Richie 'Drapski'`, and `MansunMusicLovers` forum threads `t=215` & `t=248`; the `ftp://mansunheaven.myftp.org` FTP protocol store itself [`4.5 GB` by Oct 2005] and the remaining `mansun.f9.co.uk/new/` monthly highlight binaries were not crawled by Wayback)*
+- **Curated & Hosted By:** Sam Garnham (`anothersam`, *Mansun Heaven*, 1998–2006) in partnership with Richard Murray (`Minuteman` / `Richie 'Drapski'`, *MansunMusicLovers* Forum & `/richie/` directory).
+- **RECOVERED Audio Binaries (`mansun_heaven_sam_and_richie_vault.zip`):**
+  1. `1997_Manchester_01_Taxloss.wma` (`5.08 MB`, `1997-05-24` Manchester Nynex Arena, BBC Radio 1)
+  2. `1997_Manchester_02_Wide_Open_Space.wma` (`4.99 MB`, `1997-05-24` Manchester Nynex Arena)
+  3. `1997_Manchester_03_She_Makes_My_Nose_Bleed.wma` (`3.38 MB`, `1997-05-24` Manchester Nynex Arena)
+  4. `richie/Take_It_Easy_Manchester_02.wma` (`5.72 MB`, *Take It Easy Chicken*, Live Manchester 2002 — hosted in `mansunheaven.co.uk/richie/`)
+  5. `richie/Legacy_Manchester_02.wma` (`3.59 MB`, *Legacy*, Live Manchester 2002 — hosted in `mansunheaven.co.uk/richie/`)
+- **Unrecovered Audio & Video Highlights Documented on `bootlegs.php` (`2003–2004`) & `viewtopic.php?t=215`:**
+  - **Live Concert: `2002-05-21` Liverpool University (`mansun.f9.co.uk/new/` — *"One of their very last live performances, includes five never released songs"*):**
+    `2002_Liverpool_01_Being_A_Girl.mp3` (`4.5 MB`), `02_Keep_Telling_Myself.mp3` (`7.4 MB`), `03_Getting_Your_Way.mp3` (`6.7 MB`), `04_Legacy.mp3` (`8.2 MB`), `05_Slipping_Away.mp3` (`7.4 MB`), `06_The_Chad_Who_Loved_Me.mp3` (`7.7 MB`), `07_This_Is_My_Home.mp3` (`6.0 MB`), `08_Wide_Open_Space.mp3` (`6.6 MB`), `09_Secrets.mp3` (`7.6 MB`), `10_Take_It_Easy_Chicken.mp3` (`11.5 MB`).
+  - **Radio Session: `2000-12-19` John Peel BBC Radio 1:**
+    `2000_Radio_1_Shot_By_Both_Sides.mp3` (`3.3 MB` — Magazine cover featuring Dominic Chad on vocals).
+  - **Radio Session: `1998-07-27` Steve Lamacq Live BBC Radio 1 (Maida Vale Studios):**
+    `1998_Radio1_01_Being_A_Girl.mp3` (`2.5 MB`), `02_Shotgun.mp3` (`6.0 MB`), `03_Negative.mp3` (`3.3 MB`), `04_Interview.mp3` (`3.9 MB`), `05_Wide_Open_Space.mp3` (`4.4 MB`).
+  - **Missing Track 4 of `1997-05-24` Manchester Nynex Arena:**
+    `1997_Manchester_04_Take_It_Easy_Chicken.wma` (`6.1 MB`).
+  - **Additional Concerts Documented in Forum Thread `viewtopic.php?t=215` (`Jan–Feb 2004`):**
+    *Leeds 2002* complete `Slipping Away` & `Getting Your Way` (uploaded by `Face In The Crowd`), *Aberystwyth (`Aber`) gig* (shared by Richie / `Minuteman`), and all 14 promo videos (`Closed_For_Business.avi`, `Being_A_Girl.avi`, `Negative.avi`, `Six.avi`, `I_Can_Only_Disappoint_U.avi`, `Electric_Man.avi`, `Fool.avi`, etc.).
+- **Verified Wayback Provenance:**
+  - `https://web.archive.org/web/20031213035436id_/http://www.mansunheaven.co.uk:80/bootlegs.php`
+  - `https://web.archive.org/web/20040208193411id_/http://www.mansunheaven.co.uk:80/bootlegs.php`
+  - `https://web.archive.org/web/20040223051809id_/http://www.mansunheaven.co.uk:80/credits.php`
+  - `https://web.archive.org/web/20040223062115id_/http://www.mansunheaven.co.uk:80/forum/viewtopic.php?t=215`
+
+---
+
 ## Template for Future Entries
 ```markdown
 ## Entry XXX — Artist: "Title" (Context)
